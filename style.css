@@ -1,0 +1,130 @@
+/* ===================== 通用 ===================== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+header {
+    position: fixed;
+    top: 20px;
+    right: 40px;
+    z-index: 1000;
+}
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+header nav ul li {
+    margin-left: 20px;
+}
+header nav ul li a {
+    text-decoration: none;
+    font-size: 14px;
+    color: white; /* 默认首页导航为白色 */
+}
+header nav ul li a.active {
+    font-weight: bold;
+}
+
+/* ===================== 首页 ===================== */
+.home-page {
+    background: url('images/daogu.jpg') no-repeat center center/cover;
+    height: 100vh;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+.home-hero {
+    position: absolute;
+    bottom: 100px;
+    left: 60px;
+    max-width: 500px;
+}
+.home-hero h1 {
+    font-size: 64px;
+    margin-bottom: 10px;
+}
+.project-author {
+    font-size: 14px;
+    position: absolute;
+    top: -80px;
+    left: 0;
+}
+.project-description {
+    font-size: 14px;
+    opacity: 0.8; /* 透明度 80% */
+    line-height: 1.4em;
+}
+
+/* ===================== About 页面 ===================== */
+.about-page {
+    background: white;
+    color: rgba(0,0,0,0.8);
+    padding-top: 100px;
+    font-family: Arial, sans-serif;
+}
+.about-page header nav ul li a {
+    color: rgba(0,0,0,1); /* About 页面导航改为黑色 */
+}
+.about-hero {
+    max-width: 80%;
+    margin: 0 auto 60px auto;
+}
+.about-hero h1 {
+    font-size: 48px;
+    margin-bottom: 30px;
+    color: rgba(0,0,0,1);
+    text-align: left;
+}
+.about-hero p {
+    font-size: 14px;
+    line-height: 1.4em;
+    color: rgba(0,0,0,0.8);
+    text-align: left;
+}
+
+/* 每个地区：左文字右图片，底部对齐，统一大小 */
+.region {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin: 80px auto;
+    max-width: 80%;
+    font-family: Arial, sans-serif;
+}
+.region-gallery img {
+    width: 30vw; /* 固定宽度一致 */
+    height: auto;
+}
+.region-text {
+    flex: 1;
+    padding-right: 40px;
+}
+.region-text h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: rgba(0,0,0,1);
+}
+.region-text p {
+    font-size: 14px;
+    line-height: 1.4em;
+    color: rgba(0,0,0,0.8);
+}
+/* ===================== Reference 页面样式 ===================== */
+.reference-list {
+    margin-top: 150px; /* 拉开和标题的距离 */
+}
+.reference-list p {
+    font-size: 14px; /* 与 About 页正文一致 */
+    line-height: 1.2em;
+    margin-bottom: 12px;
+    color: rgba(0,0,0,0.8); /* 深灰色 */
+}
+.reference-list a {
+    text-decoration: none;
+    color: rgba(0,0,0,0.8);
+}
+.reference-list a:hover {
+    text-decoration: underline;
+}
